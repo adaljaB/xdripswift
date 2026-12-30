@@ -1,0 +1,16 @@
+
+name: Runner Diagnostic Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-ubuntu-24:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo "Ubuntu 24.04 is working"
+
+  test-ubuntu-26:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: echo "Ubuntu 26.04 is working"
